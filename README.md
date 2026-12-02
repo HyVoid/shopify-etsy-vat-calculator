@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Shopify & Etsy VAT Calculator (Excel Template): Instant EU OSS & Multi-Country Tax Return Spreadsheet for Beginners
 
 <img width="1920" height="790" alt="Shopify and Etsy Monthly VAT Dashboard Excel 365 Template Overview" src="https://github.com/user-attachments/assets/d6ee6f09-1f74-4805-87d6-cd1b78da29e4" />
