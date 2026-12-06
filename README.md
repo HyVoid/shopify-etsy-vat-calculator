@@ -26,7 +26,6 @@ The **Shopify & Etsy Monthly VAT Dashboard** is a ready-to-use cross-border ecom
 > Stop rebuilding spreadsheets every filing period. Get the continuously maintained, plug-and-play Excel 365 workbook with automated refund recovery, 5-point audit diagnostics, and an Accountant Review Statement—backed by a **30-day, no-questions-asked money-back guarantee**.
 > 👉 [**Get the Done-For-You Shopify & Etsy Monthly VAT Dashboard on Theseus Workshop**](https://www.theseusworkshop.com/l/ytjhap?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-etsy-vat-dashboard)
 >
-> 👀 **Want to Look Inside First?** → [**Inspect the Live Workbook Layout in Google Sheets**](https://docs.google.com/spreadsheets/d/1OxpKqVmu-yXN7zc7j2Yc_8c1wbEC4cW5/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
 ---
 
@@ -95,9 +94,8 @@ Built directly around the high-frequency bottlenecks faced by independent seller
 
 Want to inspect the layout, country database, and calculation flow before grabbing your own copy? Open the read-only preview directly in your browser:
 
-👉 **[View the Interactive Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1OxpKqVmu-yXN7zc7j2Yc_8c1wbEC4cW5/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+**
 
-> **Preview Compatibility Note:** Google Sheets does not support all native Microsoft Excel 365 dynamic array functions, so you may see occasional `#NAME?` warnings in the online preview. These are preview-only display limitations. Once you download and open the `.xlsx` workbook in **Microsoft Excel 365 (Windows or Mac)**, every calculation runs automatically with zero errors.
 
 ---
 
