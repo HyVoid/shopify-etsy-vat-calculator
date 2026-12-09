@@ -299,6 +299,17 @@ Explore our full multi-industry library of operational templates on our GitHub p
 
 ---
 
+## Questions, Feedback & Product Updates
+
+This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+
+- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Technical bugs:** Use the [Report a bug issue form](https://github.com/HyVoid/shopify-etsy-vat-calculator/issues/new?template=bug-report.yml) in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+
+---
+
 ## License
 
 This project is licensed under the **Apache License 2.0**. See the `LICENSE` file for details.
