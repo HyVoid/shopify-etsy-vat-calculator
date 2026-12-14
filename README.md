@@ -293,7 +293,7 @@ We translate complex, real-world industry logic—across **Compliance, Cash Flow
 
 - **[eu-ppwr-compliance-tracker](https://github.com/HyVoid/eu-ppwr-compliance-tracker)** — *Packaging & Regulatory Compliance:* Verify supplier packaging declarations against EU PPWR regulatory thresholds and mass-balance tolerances before EU DoC sign-off.
 - **[Reckon-IIF-Converter](https://github.com/HyVoid/Reckon-IIF-Converter)** — *Accounting & Cash Flow Migration:* Convert raw CRM invoice exports into validated, import-ready accounting files to eliminate migration errors.
-- **[cars-702-705-flight-duty-time-tracker-excel](https://github.com/HyVoid/cars-702-705-flight-duty-time-tracker-excel)** — *Operational & Aviation Compliance:* Translate complex aviation duty-time regulations into immediate, actionable operational constraints.
+- **[flight-duty-tracker](https://github.com/HyVoid/flight-duty-tracker)** — *Operational & Aviation Compliance:* Translate complex aviation duty-time regulations into immediate, actionable operational constraints.
 
 Explore our full multi-industry library of operational templates on our GitHub profile or at [TheseusWorkshop.com](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-etsy-vat-dashboard).
 
