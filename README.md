@@ -321,8 +321,8 @@ Theseus Workshop turns established business and operational logic into practical
 If your ecommerce compliance workflow connects to EU packaging regulations, multi-store Shopify P&L reconciliation, order-level channel profitability, or accounting data migration, these adjacent tools cover related workflows:
 
 - [**eu-ppwr-compliance-tracker**](https://github.com/HyVoid/eu-ppwr-compliance-tracker) — Verifies supplier packaging declarations against EU PPWR regulatory thresholds and mass-balance tolerances prior to EU Declaration of Conformity sign-off.
-- [**shopify-pnl-reconciliation-excel**](https://github.com/HyVoid/shopify-pnl-reconciliation-excel) — Reconciles multi-store Shopify sales exports, SKU and Bundle COGS, allocated multi-currency OPEX, and bank/Wise statements into a monthly P&L.
-- [**ecommerce-profit-calculator-excel**](https://github.com/HyVoid/ecommerce-profit-calculator-excel) — Reconciles sales payouts, shipping costs, payment fees, and marketplace commissions across channels and currencies for order-level profitability.
+- [**shopify-Financial-Reconciliation**](https://github.com/HyVoid/shopify-Financial-Reconciliation) — Reconciles multi-store Shopify sales exports, SKU and Bundle COGS, allocated multi-currency OPEX, and bank/Wise statements into a monthly P&L.
+- [**E-commerce-Profit-Margin**](https://github.com/HyVoid/E-commerce-Profit-Margin) — Reconciles sales payouts, shipping costs, payment fees, and marketplace commissions across channels and currencies for order-level profitability.
 - [**Reckon-IIF-Converter**](https://github.com/HyVoid/Reckon-IIF-Converter) — Converts raw CRM invoice exports into validated, import-ready accounting files to reduce migration errors.
 
 ---
